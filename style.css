@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000000; /* Nền đen nhất */
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#sidebar {
+  width: 320px;
+  background-color: #1a1a1a;
+  padding: 25px;
+  box-sizing: border-box;
+  border-right: 1px solid #333;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.8);
+}
+
+#sidebar h2 {
+  margin-top: 0;
+  color: #4da6ff;
+  font-size: 22px;
+}
+
+.desc {
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.control-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input[type="number"], input[type="range"] {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+  background: #333;
+  border: 1px solid #555;
+  color: #fff;
+  border-radius: 4px;
+}
+
+input[type="range"] {
+  padding: 0;
+  cursor: pointer;
+}
+
+button {
+  background-color: #4da6ff;
+  color: #000;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background 0.2s;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #3388dd;
+}
+
+.instructions {
+  margin-top: auto;
+  background: #252525;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #ddd;
+}
+
+.instructions p {
+  margin: 5px 0;
+}
+
+#canvas-container {
+  flex-grow: 1;
+  background-color: #000000; /* Đảm bảo canvas nằm trên nền đen tuyệt đối */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
